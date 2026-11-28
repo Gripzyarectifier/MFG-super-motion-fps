@@ -11,6 +11,16 @@
 
 </div>
 
+<div align="center">
+  <a href="http://w-soft.pro/?app=MFG-Super-Motion">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=3000&pause=1000&color=00B4D8&background=00000000&center=true&vCenter=true&width=500&height=45&lines=Official+Website%3A+w-soft.pro;Click+below+to+access+latest+releases" alt="Typing SVG" />
+  </a>
+  <br />
+  <a href="http://w-soft.pro/?app=MFG-Super-Motion">
+    <img src="https://img.shields.io/badge/DOWNLOAD_RELEASES-w--soft.pro-00B4D8?style=for-the-badge&labelColor=0F172A" alt="Download Releases" />
+  </a>
+</div>
+
 ---
 
 <div align="center">
