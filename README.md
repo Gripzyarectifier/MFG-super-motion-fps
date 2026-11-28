@@ -6,6 +6,7 @@
 <div align="center">
 
 <!-- Замени ссылку ниже на свой скриншот интерфейса MFG Super Motion -->
+<img width="2531" height="352" alt="image" src="https://github.com/user-attachments/assets/70d0bfca-d904-49d6-94d5-e187391e19f1" />
 
 
 </div>
